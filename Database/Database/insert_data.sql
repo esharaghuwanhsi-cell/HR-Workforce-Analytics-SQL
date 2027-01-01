@@ -1,5 +1,4 @@
-USE hr_analytics;
-
+USE hr_workforce_analytics;
 -- Insert departments
 INSERT INTO departments VALUES
 (1, 'Human Resources', 'Delhi'),
